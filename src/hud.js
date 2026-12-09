@@ -42,6 +42,7 @@ export class Hud {
         <p id="spielzahlen" hidden></p>
         <p id="offline" hidden></p>
         <p id="stand">Stand ${typeof __BUILD__ !== 'undefined' ? __BUILD__ : '?'}</p>
+        <p id="rechtliches"><a href="https://almaz6380.github.io/" target="_blank" rel="noopener">Impressum &amp; Datenschutz</a></p>
         <p class="help">${TOUCH
           ? 'Links ziehen zum Laufen · rechts wischen zum Umsehen · FEUER halten · ⤒ springen · R nachladen · Q Spezial · ☰ Pause'
           : 'WASD laufen · Shift sprinten · Leertaste springen · Klick schießen · R nachladen · Q Spezial · V Ansicht · M Ton · Esc Menü'}</p>
